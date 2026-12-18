@@ -36,7 +36,13 @@
       "esbuild"
     ],
     "overrides": {
-      "js-yaml": "^4.3.2"
+      "js-yaml": "^4.3.2",
+      "brace-expansion@1": "^1.1.22",
+      "brace-expansion@5": "^5.0.12",
+      "minimatch@10": "^11.0.8",
+      "cross-spawn": "^7.1.1",
+      "semver@7": "^7.8.6",
+      "semver@6": "^6.3.2"
     }
   },
   "devDependencies": {
@@ -46,6 +52,6 @@
     "prettier": "^3.4.2",
     "typescript": "^5.7.2",
     "typescript-eslint": "^8.18.0",
-    "vitest": "^5.0.0"
+    "vitest": "^5.1.2"
   }
 }
